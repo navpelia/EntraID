@@ -47,7 +47,7 @@ Tenant Restrictions v2 do NOT take effect until enforcement is enabled via Globa
   
 - Microsoft Traffic Forwarding profile enabled in Global Secure Access for the users/devices you plan to enforce the policy on. The Microsoft traffic profile ensures that login traffic (to Azure AD, Microsoft 365, etc.) is tunnelled via the GSA client, which is required for Tenant Restrictions to work. In the Entra admin center, go to Global Secure Access > Connect > Traffic forwarding, enable the Microsoft traffic profile, and assign it to your test user or a pilot group.
 
-<img width="480" height="652" alt="image" src="https://github.com/user-attachments/assets/6dab6915-f6a2-4796-b7f6-b5e2854efebc" />
+<img width="480" height="652" alt="image" src="https://github.com/user-attachments/assets/d5a2adf0-00c3-47b2-a9f2-0482bfb1fbc1" />
 
 ---
 
@@ -67,7 +67,7 @@ Identity > External Identities > Cross-tenant access settings
 
 | 📌 This blocks all external tenants unless explicitly allowed.
 
-<img width="707" height="325" alt="image" src="https://github.com/user-attachments/assets/fe3da2eb-9ed3-43e5-992b-7b57f8a358fc" />
+<img width="707" height="325" alt="image" src="https://github.com/user-attachments/assets/6b99471e-12f1-4745-8f8d-fed973aebd79" />
 
 
 ---
@@ -92,7 +92,7 @@ Global Secure Access > Settings > Session management
 
 | ✅ This is the enforcement switch
 
-<img width="1008" height="653" alt="image" src="https://github.com/user-attachments/assets/78757b05-27ab-4abb-8b7a-266170f19429" />
+<img width="1008" height="653" alt="image" src="https://github.com/user-attachments/assets/f5da1ea6-dbe3-4e7e-86ef-b98daa890ee6" />
 
 ---
 
